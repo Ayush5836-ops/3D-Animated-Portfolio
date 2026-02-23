@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-sans bg-primary text-white antialiased; }
+  h1,h2,h3,h4,h5,h6 { @apply font-bold; }
+  a { @apply transition duration-300; }
+}
+
+@layer components {
+  .section {@apply py-20 px-6 lg:px-16; }
+  .glass-card { @apply bg-white/10 dark:bg-white/10 backdrop-blur-md border border-white/20 rounded-xl shadow-lg p-6; }
+  .btn-primary { @apply px-6 py-3 rounded-lg bg-accent text-black font-semibold transition shadow-glow; }
+  .btn-primary:hover { @apply bg-white text-accent; }
+  .btn-outline { @apply px-6 py-3 rounded-lg border border-accent text-accent font-semibold transition; }
+  .btn-outline:hover { @apply bg-accent text-black; }
+  .tilt-card { transform-style: preserve-3d; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+  .tilt-card:hover { transform: perspective(800px) rotateY(8deg) rotateX(6deg) scale(1.03); box-shadow: 0 15px 35px rgba(0,0,0,0.35); }
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.hover\:rotate-x-6:hover {
+  transform: rotateX(12deg) translateY(-4px);
+}
