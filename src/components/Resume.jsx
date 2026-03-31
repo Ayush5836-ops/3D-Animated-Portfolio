@@ -1,5 +1,5 @@
 export default function Resume() {
-  const FILE_ID = "1AtROKCIf4ydYdXjeMld2bwacvb8EhSF7";
+  const FILE_ID = "1rYeGwvaPJ-G94Hsch-nepRWiGA2Ez6uH";
 
   return (
     <section id="resume" className="section bg-slate-800 text-gray-200">
